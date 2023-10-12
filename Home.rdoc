@@ -1,8 +1,7 @@
 # Web
 ## Make your dreams
 ### **set it on your own site!** make a new page with the name:'webftk.html' en  copy the code:
-<!DOCTYPE html>
-<html>
+
     <head>
         <link rel="stylesheet" type="text/css" href="/web/css/style.css">
         <title>Web</title>
